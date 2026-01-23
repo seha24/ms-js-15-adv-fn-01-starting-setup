@@ -29,3 +29,24 @@ function printHobbies(h) {
   console.log(h);
 }
 printHobbies(hobbies);
+
+function createTaxCalculator(tax) {
+  function calculateTax(amount) {
+    return amount * tax;
+  }
+
+  return calculateTax;
+}
+
+// const vatAmount = calculateTax(100, 0.19);
+// const incomeTax = calculateTax(100, 0.25);
+
+const calculateVatAmount = createTaxCalculator(0.19);
+const calculateIncomeTaxAmount = createTaxCalculator(0.25);
+
+console.log(calculateVatAmount(100));
+console.log(calculateVatAmount(200));
+
+console.log(calculateIncomeTaxAmount(300));
+console.log(calculateIncomeTaxAmount(400));
+console.log(calculateIncomeTaxAmount(500));
