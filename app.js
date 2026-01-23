@@ -55,8 +55,11 @@ console.log(calculateIncomeTaxAmount(300));
 let userName = 'John';
 
 function greetUser() {
-  console.log('Hi ' + userName);
+  let name = 'Anna';
+  console.log('Hi ' + name);
 }
+
+let name = 'MAX';
 
 userName = 'Jack';
 
