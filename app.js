@@ -50,8 +50,14 @@ const calculateIncomeTaxAmount = createTaxCalculator(0.25);
 multipiler = 1.2;
 
 console.log(calculateVatAmount(100));
-console.log(calculateVatAmount(200));
-
 console.log(calculateIncomeTaxAmount(300));
-console.log(calculateIncomeTaxAmount(400));
-console.log(calculateIncomeTaxAmount(500));
+
+let userName = 'John';
+
+function greetUser() {
+  console.log('Hi ' + userName);
+}
+
+userName = 'Jack';
+
+greetUser();
